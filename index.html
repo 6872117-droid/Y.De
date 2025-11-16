@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuscrito Íntimo: El Amor Indescriptible</title>
+    <!-- Carga de Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración personalizada de Tailwind para el nuevo modelo oscuro --><script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'paper-dark': '#3A3A3A',    // Fondo oscuro, tipo carbón/pizarra
+                        'ink-light': '#F0EAD6',     // Tinta clara, tipo crema
+                        'accent-gold': '#C39D69',   // Dorado antiguo
+                        'accent-lavender': '#A5A9C2', // Lavanda silenciado
+                        'text-secondary': '#D0C4B4', // Tono intermedio para texto
+                    },
+                    fontFamily: {
+                        sans: ['Cormorant Garamond', 'serif'], 
+                        serif: ['Playfair Display', 'serif'], 
+                        script: ['Great Vibes', 'cursive'], // Nueva fuente de script para títulos
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;700&family=Playfair+Display:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos base para el nuevo tema oscuro */
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #3A3A3A; /* paper-dark */
+            color: #F0EAD6; /* ink-light */
+            line-height: 1.8; /* Aumenta la legibilidad del texto */
+        }
+        /* Estilos para el efecto de scroll-reveal */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px); /* Movimiento más pronunciado */
+            transition: opacity 1.8s ease-out, transform 1.2s ease-out;
+            will-change: opacity, transform;
+        }
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Estilo para el botón de acento dorado (antique gold) */
+        .gold-button {
+            transition: all 0.3s ease;
+            background-color: #C39D69; /* accent-gold */
+            color: #3A3A3A; /* paper-dark para contraste */
+            box-shadow: 0 4px 10px rgba(195, 157, 105, 0.5);
+            letter-spacing: 1px;
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 15px rgba(195, 157, 105, 0.7);
+            background-color: #D4AF7C; 
+        }
+
+        /* Estilo para los 'Pasajes' reestructurados para el tema oscuro */
+        .milestone-stanza {
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 700px; /* Columna más estrecha para parecer una página de diario */
+            padding: 30px 0;
+            border-bottom: 1px dashed #A5A9C2; /* Línea lavanda silenciada */
+            transition: all 0.3s ease;
+            text-align: left;
+        }
+        .milestone-stanza:last-child {
+            border-bottom: none;
+        }
+        .milestone-stanza:hover {
+            background-color: rgba(65, 65, 65, 0.5); /* Fondo muy sutil al pasar el ratón */
+            transform: scale(1.005);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Estilo para la caja de citas interactiva */
+        #quote-box {
+            cursor: pointer;
+            transition: all 0.5s ease;
+            border: 2px solid #C39D69; /* Marco dorado */
+            background-color: rgba(165, 169, 194, 0.1); /* Fondo muy transparente */
+        }
+        #quote-box:hover {
+            filter: brightness(1.1);
+            box-shadow: 0 0 30px rgba(195, 157, 105, 0.5);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Sección de Cabecera / Héroe - El encabezado de la carta en cursiva --><header class="bg-paper-dark py-20 reveal-on-scroll">
+        <div class="container mx-auto px-6 text-center max-w-4xl">
+            <h1 class="text-7xl md:text-8xl font-script text-accent-gold mb-4 tracking-wider">
+                Para Ti, Mi Amor.
+            </h1>
+            <h2 class="text-3xl md:text-4xl font-serif font-light tracking-widest text-accent-lavender">
+                Nuestra Paz: Un Refugio que Trasciende la Palabra.
+            </h2>
+            <p class="mt-8 max-w-2xl mx-auto text-xl italic text-text-secondary font-sans">
+                A la persona que es mi hogar, mi calma y mi mundo entero.
+            </p>
+        </div>
+    </header>
+
+    <!-- 1. El Susurro Inicial - Desarrollo de la Narrativa --><section id="susurro" class="py-20 md:py-32 bg-paper-dark">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="md:flex md:items-start md:space-x-12">
+                <!-- Contenido de Texto --><div class="md:w-1/2 reveal-on-scroll">
+                    <h3 class="text-4xl font-serif mb-8 text-accent-gold border-b border-accent-lavender inline-block pb-1">
+                        La Profundidad de Nuestro Origen
+                    </h3>
+                    <p class="text-xl leading-relaxed text-ink-light mb-6 font-sans">
+                        <span class="text-6xl text-accent-lavender float-left mr-3 leading-none font-script">C</span>uando pienso en ti, no encuentro una palabra lo suficientemente grande para encapsular la verdad de mi sentimiento. Nuestro amor nunca fue una chispa fugaz, ni una urgencia del destino; fue la lenta y majestuosa promesa de un jardín plantado en el silencio de nuestras almas. Nos encontramos en la quietud de una mañana de rocío, donde la belleza de lo que es real se toma su tiempo para manifestarse plenamente.
+                    </p>
+                    <p class="text-lg leading-relaxed text-text-secondary mb-4">
+                        Tú me has enseñado que la confianza es un milagro cultivado, no una demanda. Cada conversación, cada mirada, cada latido compartido es un rayo de luna sobre la tierra fértil de nuestro futuro. En tus ojos descubrí un refugio que jamás supe que necesitaba, un lugar donde el alma puede desnudarse sin temor al juicio, solo ante la certeza de la aceptación total.
+                    </p>
+                    <p class="text-lg italic text-accent-gold pt-4 font-sans border-t border-accent-gold/30 mt-4">
+                        "Contigo, mi amor, cada día es una obra de arte pintada con paciencia y verdad."
+                    </p>
+                </div>
+                <!-- Caja de Citas Interactiva --><div class="md:w-1/2 mt-10 md:mt-0 reveal-on-scroll delay-300">
+                    <div id="quote-box" onclick="changeQuote()"
+                         class="flex flex-col justify-center items-center h-96 w-full rounded-xl shadow-2xl p-8 text-center">
+                        <p id="current-quote" class="text-3xl font-script italic text-accent-gold transition duration-500 ease-in-out">
+                            "Pulsa aquí para recibir una semilla de inspiración."
+                        </p>
+                        <span id="quote-author" class="mt-4 text-accent-lavender font-serif font-semibold text-lg uppercase tracking-wider">
+                            — Para mi Novio
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN: Lo Indescriptible --><section id="indescriptible" class="py-20 md:py-32 bg-paper-dark">
+        <div class="container mx-auto px-6 text-center max-w-4xl reveal-on-scroll border-y-4 border-accent-gold/50 py-16">
+            <h3 class="text-6xl font-script mb-10 text-accent-gold tracking-widest">
+                El Vasto Lenguaje del Alma
+            </h3>
+            <p class="text-2xl leading-relaxed italic text-ink-light font-serif max-w-3xl mx-auto mb-8">
+                Mi amor, si el mundo me exigiera definir con una sola palabra el amor que siento por ti, fracasaría gloriosamente. No puedo describirlo porque no es un objeto; es el aire que respiro, el silencio que me da paz. Es la constelación que solo yo puedo ver en la noche. Es más grande que la luz de todas las estrellas, más profundo que el mar ancestral, y más silencioso que la certeza de que el sol volverá a salir.
+            </p>
+            <p class="text-xl leading-relaxed text-text-secondary font-sans max-w-3xl mx-auto">
+                Las palabras son limitadas; son meras herramientas humanas. Lo que me has dado y lo que compartimos existe en ese espacio sagrado donde el lenguaje se rinde y la vida verdadera y eterna comienza. Por eso, mi amor, solo me queda sentirlo en cada célula, sabiendo que estas notas son apenas un eco susurrado de la verdad monumental que reside en mi alma.
+            </p>
+            <p class="mt-8 text-xl text-accent-lavender font-serif border-t border-accent-lavender/30 pt-4 inline-block">
+                Es la eternidad latiendo suavemente a través del tiempo.
+            </p>
+        </div>
+    </section>
+
+    <!-- 2. Hitos reestructurados como Estrofas/Manuscrito --><section id="hitos" class="py-20 md:py-32 bg-paper-dark">
+        <div class="container mx-auto px-6 text-center max-w-4xl">
+            <h3 class="text-5xl font-script mb-16 text-accent-lavender reveal-on-scroll">
+                Los Tres Pasajes de Nuestra Unión
+            </h3>
+        </div>
+
+        <div class="container mx-auto px-6">
+            
+            <!-- Pasaje I --><div class="milestone-stanza reveal-on-scroll">
+                <div class="flex items-start">
+                    <span class="text-5xl font-script text-accent-gold mr-6">I.</span>
+                    <div class="text-left">
+                        <h4 class="text-2xl font-serif font-semibold mb-2 text-text-secondary">Tu Espacio Sagrado (Libertad Absoluta)</h4>
+                        <p class="text-lg leading-relaxed text-ink-light font-sans">
+                            Te he concedido el vasto e incondicional derecho a tu propio universo. Entiendo que el amor verdadero, el que trasciende el momento, no restringe jamás; por el contrario, expande el ser de quien amas y le da alas. Este fue nuestro primer y más importante acto de fe: honrar tu distancia interna y tu individualidad sin condiciones.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pasaje II --><div class="milestone-stanza reveal-on-scroll delay-300">
+                <div class="flex items-start">
+                    <span class="text-5xl font-script text-accent-gold mr-6">II.</span>
+                    <div class="text-left">
+                        <h4 class="text-2xl font-serif font-semibold mb-2 text-text-secondary">La Luz de tu Alma (Vulnerabilidad)</h4>
+                        <p class="text-lg leading-relaxed text-ink-light font-sans">
+                            Con la infinita delicadeza de una flor que se abre, me has desvelado tus verdades más profundas. Tu vulnerabilidad, mi amor, se convirtió en la más bella y poderosa de las armaduras, forjada en el fuego suave de mi total e inquebrantable aceptación. Entre nosotros no existen las expectativas; solo existe la bendición de tu presencia tal como eres.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pasaje III --><div class="milestone-stanza reveal-on-scroll delay-600">
+                <div class="flex items-start">
+                    <span class="text-5xl font-script text-accent-gold mr-6">III.</span>
+                    <div class="text-left">
+                        <h4 class="text-2xl font-serif font-semibold mb-2 text-text-secondary">La Armonía Resonante (La Paz Compartida)</h4>
+                        <p class="text-lg leading-relaxed text-ink-light font-sans">
+                            Nuestro silencio ha ascendido de ser una simple ausencia de ruido a convertirse en la melodía más pura y esencial de nuestra unión. Dos corazones latiendo al unísono, al compás de una profunda e inquebrantable paz. Mi juramento, mi última palabra, mi refugio: ser siempre tu refugio y tu calma.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 3. Nuestro Voto Silencioso - La Firma de la Carta --><section id="voto" class="py-20 md:py-32 bg-paper-dark">
+        <div class="container mx-auto px-6 text-center reveal-on-scroll max-w-4xl">
+            <h3 class="text-5xl font-script mb-8 text-accent-lavender">
+                Nuestra Eterna Promesa
+            </h3>
+            <p class="max-w-3xl mx-auto text-xl leading-relaxed text-ink-light mb-12 font-sans">
+                Aquí, en el cenit de nuestro afecto, no hay gestos grandiosos que puedan competir con la suave permanencia de saber que estás a mi lado. Hemos aprendido que la verdadera fortaleza reside en la calma compartida, y que nuestro amor es el jardín que crece paciente y fuerte, contigo.
+            </p>
+
+            <!-- Contenedor del Mensaje Oculto --><div id="hidden-message-container" class="mt-10">
+                <button id="revealButton" onclick="revealMessage()"
+                        class="gold-button font-bold py-4 px-10 rounded-full shadow-lg hover:brightness-110">
+                    Pulsa para Encontrar el Último Tesoro
+                </button>
+                <p id="messageText" class="mt-8 text-3xl font-script text-accent-lavender italic hidden transition duration-700 ease-in-out transform scale-95 opacity-0">
+                    <!-- El mensaje oculto se insertará aquí --></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página simple - Como una firma --><footer class="bg-paper-dark py-8 border-t border-accent-gold/20">
+        <div class="container mx-auto px-6 text-center text-sm opacity-80 text-text-secondary font-sans">
+            Siempre Tuyo/a. Un amor que florece contigo, más allá de toda descripción.
+        </div>
+    </footer>
+
+
+    <script>
+        // Array de citas románticas para la caja interactiva (actualizadas para ser más personales)
+        const quotes = [
+            { text: "La paciencia no es esperar pasivamente, es mirar nuestro futuro crecer contigo, mi amor.", author: "El Cultivador" },
+            { text: "La prisa nunca podrá tocar la quietud que siento al estar en tus brazos.", author: "El Silencio" },
+            { text: "En la lentitud de un abrazo, encuentro la forma perfecta de nuestro amor.", author: "El Diseño" },
+            { text: "El verdadero romance eres tú, construido sobre la base de mi aceptación total de quien eres.", author: "La Base" },
+            { text: "Cada día es una página más, escrita en mi corazón con tu nombre.", author: "El Cronista" }
+        ];
+        let currentQuoteIndex = 0;
+
+        function changeQuote() {
+            const quoteElement = document.getElementById('current-quote');
+            const authorElement = document.getElementById('quote-author');
+            const quoteBox = document.getElementById('quote-box');
+
+            // Añadir animación de desvanecimiento
+            quoteElement.classList.add('opacity-0', 'scale-90');
+            authorElement.classList.add('opacity-0');
+
+            setTimeout(() => {
+                // Avanzar al siguiente índice
+                currentQuoteIndex = (currentQuoteIndex + 1) % quotes.length;
+                const nextQuote = quotes[currentQuoteIndex];
+
+                // Actualizar el contenido
+                quoteElement.textContent = `"${nextQuote.text}"`;
+                authorElement.textContent = `— ${nextQuote.author}`;
+                
+                // Remover animación para que reaparezca
+                quoteElement.classList.remove('opacity-0', 'scale-90');
+                authorElement.classList.remove('opacity-0');
+            }, 300); // Coincide con la duración de la transición
+        }
+
+        // Función para el efecto de revelación de contenido (Scroll Reveal)
+        function setupScrollReveal() {
+            // Selecciona todos los elementos con la clase 'reveal-on-scroll'
+            const revealElements = document.querySelectorAll('.reveal-on-scroll');
+
+            // Opciones para el Intersection Observer
+            const observerOptions = {
+                root: null, // viewport
+                rootMargin: '0px',
+                threshold: 0.1 // 10% del elemento visible para ser revelado
+            };
+
+            // Callback que se ejecuta cuando el elemento intersecta con el viewport
+            const observerCallback = (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Si el elemento es visible, añade la clase 'is-visible'
+                        entry.target.classList.add('is-visible');
+                        // Deja de observar el elemento una vez revelado
+                        observer.unobserve(entry.target);
+                    }
+                });
+            };
+
+            // Crea e inicia el observador
+            const observer = new IntersectionObserver(observerCallback, observerOptions);
+
+            revealElements.forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // Función para el botón que revela el mensaje oculto
+        function revealMessage() {
+            const button = document.getElementById('revealButton');
+            const message = document.getElementById('messageText');
+
+            // Mensaje secreto dedicado
+            const hiddenVow = "P.D.: Nuestro amor no se mide en años, sino en la profundidad de cada latido compartido. Eres mi hogar, mi paz, y mi mejor amigo/a. Te amo con un amor tan vasto que no cabe en palabras.";
+
+            // Cambia el texto del mensaje
+            message.textContent = hiddenVow;
+
+            // Muestra el mensaje con una animación
+            message.classList.remove('hidden', 'opacity-0', 'scale-95');
+            message.classList.add('opacity-100', 'scale-100');
+
+            // Actualiza el botón para que parezca una firma final
+            button.textContent = 'Tesoro Encontrado';
+            button.classList.remove('bg-accent-gold', 'hover:brightness-110');
+            button.classList.add('bg-accent-lavender/30', 'text-ink-light', 'cursor-default');
+            button.onclick = null; // Deshabilita el botón
+        }
+
+        // Llama a la función de scroll-reveal cuando el DOM esté completamente cargado
+        document.addEventListener('DOMContentLoaded', setupScrollReveal);
+    </script>
+
+</body>
+</html>
